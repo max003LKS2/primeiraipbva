@@ -46,8 +46,16 @@
             <div class="filete"></div>
         </div>
     </section>
-        <nav class="container chips" aria-label="Séries"><a class="chip" href="#hebreus">Hebreus <span>8</span></a><a class="chip" href="#ester">Ester <span>4</span></a><a class="chip" href="#outras">Outras <span>2</span></a></nav>
-        <section class="secao" id="hebreus">
+        <div class="container abas" role="tablist" aria-label="Séries de pregações" data-abas>
+            <button class="aba" type="button" role="tab" id="aba-hebreus" aria-controls="hebreus" aria-selected="true">Hebreus <span>8</span></button>
+            <button class="aba" type="button" role="tab" id="aba-ester" aria-controls="ester" aria-selected="false" tabindex="-1">Ester <span>4</span></button>
+            <button class="aba" type="button" role="tab" id="aba-atos" aria-controls="atos" aria-selected="false" tabindex="-1">Atos <span>4</span></button>
+            <button class="aba" type="button" role="tab" id="aba-romanos" aria-controls="romanos" aria-selected="false" tabindex="-1">Romanos <span>3</span></button>
+            <button class="aba" type="button" role="tab" id="aba-oseias" aria-controls="oseias" aria-selected="false" tabindex="-1">Oseias <span>3</span></button>
+            <button class="aba" type="button" role="tab" id="aba-outras" aria-controls="outras" aria-selected="false" tabindex="-1">Outras <span>3</span></button>
+            <button class="aba" type="button" role="tab" id="aba-convidados" aria-controls="convidados" aria-selected="false" tabindex="-1">Convidados <span>5</span></button>
+        </div>
+        <section class="secao painel-aba" id="hebreus" role="tabpanel" aria-labelledby="aba-hebreus">
             <div class="container">
                 <div class="serie"><span class="kicker" style="margin:0">Série · Carta aos Hebreus</span></div>
                 <div class="lista-sermoes">
@@ -190,7 +198,7 @@
                 </div>
             </div>
         </section>
-        <section class="secao areia" id="ester">
+        <section class="secao painel-aba" id="ester" role="tabpanel" aria-labelledby="aba-ester" hidden>
             <div class="container">
                 <div class="serie"><span class="kicker" style="margin:0">Série · Livro de Ester</span></div>
                 <div class="lista-sermoes">
@@ -265,9 +273,259 @@
                 </div>
             </div>
         </section>
-        <section class="secao" id="outras">
+        <section class="secao painel-aba" id="atos" role="tabpanel" aria-labelledby="aba-atos" hidden>
+            <div class="container">
+                <div class="serie"><span class="kicker" style="margin:0">Série · Atos dos Apóstolos</span></div>
+                <div class="lista-sermoes">
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=w4hjm4aMABY" target="_blank" rel="noopener" aria-label="Abrir: O Evangelho nos traz muitas bênçãos temporais!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/w4hjm4aMABY/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Atos 21.17-26</strong><time>16/10/2022</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>O Evangelho nos traz muitas bênçãos temporais!</h3>
+                        <p>Paulo chega a Jerusalém, é recebido com alegria e presta contas a Tiago e aos presbíteros. Além da maior bênção, a reconciliação com Deus, o evangelho traz bênçãos para a caminhada aqui: a comunhão dos santos e a mútua advertência. O sermão também mostra que costumes e tradições não salvam nem podem ser impostos aos irmãos.</p>
+                        <ul class="pontos">
+                            <li>A comunhão dos santos: os irmãos recebem Paulo com alegria e judeus e gentios se reúnem, porque a igreja é um só corpo e a obra é de Deus (At 21.17-20).</li>
+                            <li>A mútua advertência: Paulo relata e também ouve o conselho de Tiago; a igreja existe para exortar e se deixar exortar (Hb 10.25; Rm 15.14).</li>
+                            <li>Tradição não salva: muitos crentes estavam presos à Lei, mas a salvação é só pela graça, e Cristo é superior a tudo isso (Rm 11.6; Gl 5.2-4; At 15.1, 5).</li>
+                            <li>Liberdade de consciência: Paulo fez o voto sem impô-lo a ninguém; não podemos transformar costumes em lei nem julgar o irmão por eles (Rm 14.1-2).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=w4hjm4aMABY" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=toEZgWkv8mI" target="_blank" rel="noopener" aria-label="Abrir: A caminhada cristã é cheia de sofrimentos!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/toEZgWkv8mI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Atos 21.1-16</strong><time>09/10/2022</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>A caminhada cristã é cheia de sofrimentos!</h3>
+                        <p>A caminho de Jerusalém, Paulo é advertido pelos irmãos em Tiro e pela profecia de Ágabo em Cesareia, mas segue convencido pelo Espírito Santo. O sermão mostra que a vida cristã é cheia de sofrimentos e que, neles, devemos confiar no amor de Cristo e orar: “faça-se a vontade do Senhor”.</p>
+                        <ul class="pontos">
+                            <li>Os irmãos de Tiro, movidos pelo Espírito, advertem Paulo e oram com ele ajoelhados na praia; Paulo, porém, segue para onde o Espírito o leva (At 21.4-5; Rm 15.30-31).</li>
+                            <li>Ágabo anuncia a prisão de Paulo, que responde estar pronto até para morrer pelo nome do Senhor; a igreja se conforma: “faça-se a vontade do Senhor” (At 21.11-14).</li>
+                            <li>Lucas compara Paulo a Jesus, mas Paulo morreria por gratidão e Cristo morreu como substituto pelos nossos pecados; esse amor nos leva a negar a nós mesmos (Is 53.10; Lc 22.42; 2Co 5.14).</li>
+                            <li>Sofrer não significa que Deus nos abandonou: ele provou seu amor em Cristo; no sofrimento, invoque o Senhor e não pegue o atalho do pecado (Rm 5.8; Sl 116.3-4; Lc 11.9-13).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=toEZgWkv8mI" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=WyrDM2TrbbI" target="_blank" rel="noopener" aria-label="Abrir: O Evangelho nos encoraja a confiar em Deus!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/WyrDM2TrbbI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Atos 20.13-35</strong><time>25/09/2022</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>O Evangelho nos encoraja a confiar em Deus!</h3>
+                        <p>Em Mileto, Paulo faz um sermão pastoral aos presbíteros de Éfeso, certo de que não os veria mais. O evangelho nos encoraja a confiar em Deus porque nos lembra as bênçãos do passado, nos fortalece nas lutas do presente e nos prepara para os desafios do futuro da igreja.</p>
+                        <ul class="pontos">
+                            <li>Paulo serviu ao Senhor com humildade e lágrimas, sem deixar de anunciar todo o desígnio de Deus: arrependimento para com Deus e fé em Jesus Cristo (At 20.19-21, 27; 1Co 4.2).</li>
+                            <li>Mesmo sabendo que o esperavam prisões, Paulo não considera a vida preciosa; o que importa é completar a carreira e terminar bem (At 20.22-24; 2Tm 4.7).</li>
+                            <li>Os presbíteros devem cuidar de si mesmos e pastorear a igreja de Deus, comprada com sangue, vigiando contra lobos de fora e de dentro (At 20.28-31).</li>
+                            <li>Paulo os entrega à palavra da graça: é mais bem-aventurado dar do que receber; a igreja deve honrar seus oficiais e valorizar o culto (At 20.32, 35; Tg 1.17; 1Co 15.10).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=WyrDM2TrbbI" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=8dfZZUmwy0c" target="_blank" rel="noopener" aria-label="Abrir: O Evangelho produz vida!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/8dfZZUmwy0c/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Atos 20.7-12</strong><time>18/09/2022</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>O Evangelho produz vida!</h3>
+                        <p>Em Trôade, a igreja se reúne no primeiro dia da semana para partir o pão, e Paulo prega até a meia-noite. O jovem Êutico dorme na janela, cai do terceiro andar e é ressuscitado. O evangelho produz vida no culto e livra da queda maior, mas é preciso zelar pelo dia do Senhor e sair da “janela”.</p>
+                        <ul class="pontos">
+                            <li>Mesmo depois de um dia de trabalho, a igreja fica até a meia-noite ouvindo a Palavra; o evangelho dá vitalidade ao culto, e a ressurreição de Êutico aponta para a vida eterna (At 20.7-12).</li>
+                            <li>O culto no primeiro dia da semana celebra a ressurreição de Cristo; falta de zelo pelo dia do Senhor é sinal de uma fé paganizada (1Co 5.7; Cl 2.16; Ap 1.10).</li>
+                            <li>Ficar na janela é estar dentro, mas olhando para fora: um coração dividido entre a igreja e o mundo, como Davi diante de Bate-Seba (2Sm 11; 1Jo 2.15).</li>
+                            <li>O que nos mantém acordados é aquilo que valorizamos; prepare-se para adorar a Deus e não deixe a Palavra em segundo plano no culto.</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=8dfZZUmwy0c" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
+        <section class="secao painel-aba" id="romanos" role="tabpanel" aria-labelledby="aba-romanos" hidden>
+            <div class="container">
+                <div class="serie"><span class="kicker" style="margin:0">Série · Carta aos Romanos</span></div>
+                <div class="lista-sermoes">
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=Ic7hqoIEXkU" target="_blank" rel="noopener" aria-label="Abrir: “Sola fide”: uma doutrina confirmada pelo Velho Testamento">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/Ic7hqoIEXkU/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Romanos 4.13-25</strong><time>03/04/2022</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>“Sola fide”: uma doutrina confirmada pelo Velho Testamento</h3>
+                        <p>Estudo sobre Romanos 4.14-15: se a bênção dependesse do esforço humano, a fé seria anulada. O pregador mostra que a lei de Deus é santa, justa e boa, mas o homem pecador a transgride, e por isso ela desperta a ira de Deus. A lei revela a sujeira do coração e nos faz correr para Cristo.</p>
+                        <ul class="pontos">
+                            <li>Fé ou esforço: se a bênção vem pelas obras, a fé é anulada; e sem fé é impossível agradar a Deus (Rm 4.14-15; Hb 11.6).</li>
+                            <li>Pecado é transgressão, ultrapassar os limites que Deus marcou; por isso o ponto de partida é conhecer os Dez Mandamentos (1Jo 3.4; Tg 2.10).</li>
+                            <li>O problema não é a lei, que é santa, justa e boa, mas nós: somos como o cavalo teimoso que precisa de freio (Rm 7.12,14; Sl 32.8-11).</li>
+                            <li>A lei é como a colher que mexe o copo e mostra a sujeira do coração; quem a rejeita acha que tudo é permitido, mas ela nos leva à cruz (Rm 1.21-22,32).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=Ic7hqoIEXkU" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=MPQFYBcYneM" target="_blank" rel="noopener" aria-label="Abrir: Depravação total: a real situação da humanidade">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/MPQFYBcYneM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Romanos 3.9-20</strong><time>04/07/2021</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>Depravação total: a real situação da humanidade</h3>
+                        <p>Estudo de Romanos 3.9-20, que fecha a seção em que Paulo mostra a depravação total do ser humano. Estar na igreja e ouvir a Palavra é um privilégio, mas não salva ninguém. O que falamos, fazemos e sentimos prova que não há temor de Deus em nós, e a lei cala toda boca para nos levar a Cristo.</p>
+                        <ul class="pontos">
+                            <li>A maior vantagem de estar na igreja é ouvir a Palavra, mas isso não salva: judeus e gregos estão todos debaixo do pecado (Rm 3.1-2,9).</li>
+                            <li>Palavras, atos e sentimentos provam a corrupção humana; o ímpio não teme a Deus porque ouve no coração a voz da transgressão (Rm 3.18; Sl 36.1).</li>
+                            <li>Temer a Deus é viver consciente da sua presença: traz intimidade, sabedoria e paz, e tira todos os outros medos (Sl 25.14; Pv 1.7; Mt 10.28-30).</li>
+                            <li>A lei alcança o mundo todo e cala toda boca: mostra nossa culpa, ao contrário da autoajuda, e nos leva a Cristo (Rm 3.19-20; Gn 6.5; Jo 5.45-47).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=MPQFYBcYneM" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar" data-sem-player>
+                    <a class="video" href="https://www.youtube.com/watch?v=49vMXAunSck" target="_blank" rel="noopener" aria-label="Abrir: O papel do cristão no Estado!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/49vMXAunSck/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Romanos 13.1-3</strong><time>15/11/2020</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>O papel do cristão no Estado!</h3>
+                        <p>Sermão sobre a relação do cristão com o Estado. Paulo ensina que toda autoridade procede de Deus e que a igreja não é anarquista, revolucionária nem partido político: deve submeter-se ao governo, que existe para frear o mal e promover o bem, e desobedecer apenas às leis que contrariam a Palavra de Deus.</p>
+                        <ul class="pontos">
+                            <li>Todo homem deve sujeitar-se às autoridades, pois elas procedem de Deus; a submissão aplica o quinto mandamento e serve de freio ao pecado (Rm 13.1; Êx 20.12).</li>
+                            <li>Quem se opõe à autoridade resiste à ordenação de Deus; o primeiro dever do Estado é causar medo nos maus e reprimir o mal (Rm 13.2-3).</li>
+                            <li>O Estado também deve promover e incentivar o bem; por pior que seja, um Estado ímpio é melhor do que a anarquia (Rm 13.3; 1Pe 2.13-14).</li>
+                            <li>Só se desobedece à lei que fere a Palavra, como as parteiras, Daniel e os apóstolos; a igreja muda o Estado pela prática do bem, não por passeatas (Êx 1.17; At 4.19; 1Pe 2.15).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=49vMXAunSck" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
+        <section class="secao painel-aba" id="oseias" role="tabpanel" aria-labelledby="aba-oseias" hidden>
+            <div class="container">
+                <div class="serie"><span class="kicker" style="margin:0">Série · Profeta Oseias</span></div>
+                <div class="lista-sermoes">
+                <article class="cartao sermao revelar" data-sem-player>
+                    <a class="video" href="https://www.youtube.com/watch?v=cflDl5e0OZg" target="_blank" rel="noopener" aria-label="Abrir: A falta de arrependimento nos impede de frutificar">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/cflDl5e0OZg/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Oseias 10.1-8</strong><time>27/09/2020</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>A falta de arrependimento nos impede de frutificar</h3>
+                        <p>Israel era uma videira plantada e cuidada por Deus, mas usou as bênçãos para si mesmo e multiplicou altares aos ídolos. A raiz do problema era um coração dividido entre Deus e Baal. Sem arrependimento não há fruto, e só quem está ligado a Cristo, a videira verdadeira, frutifica.</p>
+                        <ul class="pontos">
+                            <li>Quanto mais Deus abençoava, mais Israel se tornava idólatra e ingrato, atribuindo a colheita ao próprio esforço e aos falsos deuses (Mt 3.10).</li>
+                            <li>O coração dividido, que segue os próprios desejos em vez da Palavra, é o mesmo dos “modernos baalins”: dinheiro, prazer e satisfação pessoal (1Rs 18.21).</li>
+                            <li>O resultado é vergonha sem arrependimento: o rei e o bezerro são levados, e os ímpios pedem que os montes caiam sobre eles (Lc 23.30; Ap 6.16-17; 2Co 5.10).</li>
+                            <li>Jesus é a videira verdadeira; só quem permanece nele dá fruto. Considere a bondade e a severidade de Deus e corra para a cruz (Jo 15.1-5; Rm 11.18-22).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=cflDl5e0OZg" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar" data-sem-player>
+                    <a class="video" href="https://www.youtube.com/watch?v=mZIP49fTces" target="_blank" rel="noopener" aria-label="Abrir: Quando não se leva a sério a Palavra, o resultado é condenação!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/mZIP49fTces/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Oseias 9.10-17</strong><time>20/09/2020</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>Quando não se leva a sério a Palavra, o resultado é condenação!</h3>
+                        <p>Deus achou Israel como uvas no deserto e tinha um plano grandioso para Efraim, mas o povo foi a Baal-Peor e se tornou abominável como os ídolos que amou. Mesmo com a intercessão do profeta, Deus os rejeitou porque não ouviam. Quem não leva a sério a Palavra colhe rejeição e condenação.</p>
+                        <ul class="pontos">
+                            <li>Deus cuidou de Israel como a menina dos seus olhos, mas o povo se consagrou à idolatria e se tornou tão desprezível quanto o ídolo (Dt 32.9-10; Nm 25; Sl 115.8).</li>
+                            <li>Efraim, o “duplamente fértil”, perderia a fertilidade e levaria seus filhos ao matador, perdendo a bênção prometida a José (Gn 49.22; 1Sm 8.7).</li>
+                            <li>Cuidado com os ambientes que nos tentam: aquilo que adoramos nos define, e quem contempla a Cristo é transformado à sua imagem (Sl 1.1; 1Co 15.33; Jr 2.5; 2Co 3.18).</li>
+                            <li>A maior tragédia é Deus nos entregar à própria sorte. Ouça a Palavra, arrependa-se e creia em Cristo, pois se Deus é por nós, ninguém nos condena (Rm 8.31-34).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=mZIP49fTces" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar" data-sem-player>
+                    <a class="video" href="https://www.youtube.com/watch?v=OkwLapAoqSE" target="_blank" rel="noopener" aria-label="Abrir: Sem Deus o sofrimento é inevitável!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/OkwLapAoqSE/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Oseias 9.1-9</strong><time>13/09/2020</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>Sem Deus o sofrimento é inevitável!</h3>
+                        <p>Durante uma festa religiosa feita diante do bezerro de ouro, Oseias diz a Israel que não se alegre. O culto centrado no homem terminaria em fome, cativeiro e fim das festas, e o povo ainda chamava o profeta de louco. Sem Deus o sofrimento é inevitável, e o dia de se arrepender é hoje.</p>
+                        <ul class="pontos">
+                            <li>A festa dos tabernáculos de Israel mudou data, sacerdotes e lugar e era feita diante do bezerro; um culto assim não agrada a Deus, por mais alegre que seja (Lv 23; Dt 16; 1Rs 12.32).</li>
+                            <li>Faltariam trigo, vinho e azeite, e o povo seria levado ao exílio, comendo coisa imunda; quem fugisse para o Egito encontraria a sepultura (Jo 8.34-36; Dn 1.8).</li>
+                            <li>É mais fácil chamar o profeta de louco do que se arrepender, mas o pregador fiel é sentinela de Deus e deve ser achado fiel (Gl 4.16; 1Co 4.1-2; Jz 20.12).</li>
+                            <li>Sem Cristo não há motivo para celebrar. “Que fareis vós no dia da solenidade?”: hoje é dia de perdão, antes do juízo (Jo 3.17-18).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=OkwLapAoqSE" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao painel-aba" id="outras" role="tabpanel" aria-labelledby="aba-outras" hidden>
             <div class="container">
                 <div class="serie"><span class="kicker" style="margin:0">Outras mensagens</span></div>
+                <div class="lista-sermoes">
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=Hqb7agQRwY0" target="_blank" rel="noopener" aria-label="Abrir: Em Cristo somos livres">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/Hqb7agQRwY0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Filemom</strong><time>09/06/2024</time></div>
+                        <h3>Em Cristo somos livres</h3>
+                        <p>Paulo, preso, escreve a Filemom, crente rico em cuja casa se reunia a igreja de Colossos, pedindo que receba de volta Onésimo, escravo fugitivo convertido na prisão, não como escravo, mas como irmão. A história ilustra o evangelho: todos somos Onésimo, e Cristo pagou a nossa dívida.</p>
+                        <ul class="pontos">
+                            <li>O evangelho não é plataforma política: transforma pessoas, que transformam famílias e a sociedade; a igreja é a consciência do Estado, não o próprio Estado.</li>
+                            <li>Filemom era um irmão fiel que reanimava os santos enquanto o pastor Epafras estava preso, mas tinha agora de lidar com Onésimo (Fm 1-7; Cl 1.7-8; Cl 4.7-17).</li>
+                            <li>Paulo apela ao amor, à sua necessidade e à providência de Deus, e se oferece como sócio: “lança tudo na minha conta” (Fm 8-19).</li>
+                            <li>Todos somos Onésimo, escravos e fugitivos de Deus; Cristo pagou o preço na cruz e torna úteis os inúteis (Jo 3.16-18; Jo 19.30; Lc 17.10; 2Co 5.17).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=Hqb7agQRwY0" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=NLasQyfV4K8" target="_blank" rel="noopener" aria-label="Abrir: Quem é Jesus pra você?">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/NLasQyfV4K8/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Mateus 16.13-17</strong><time>19/09/2021</time><span>Pb. Orlando</span></div>
+                        <h3>Quem é Jesus pra você?</h3>
+                        <p>Jesus pergunta aos discípulos o que o povo dizia dele e, em seguida, o que eles mesmos diziam. Entre tantas opiniões sobre Cristo, cada um precisa responder pessoalmente quem ele é. Pedro confessa: “Tu és o Cristo, o Filho do Deus vivo”, resposta que só vem por revelação do Pai.</p>
+                        <ul class="pontos">
+                            <li>Vivemos de opiniões e aparências, mas Deus vê o coração; também sobre Jesus há muitas opiniões, e a pergunta dele é pessoal (1Sm 16.7; Mt 16.15).</li>
+                            <li>Reconhecer Cristo não é fácil: Tomé, Filipe e os discípulos de Emaús andaram com ele e não o reconheceram (Jo 14.5-10; Jo 20.26-27; Lc 24.31-32).</li>
+                            <li>Cristo é tudo: eterno, Criador, anunciado em toda a Escritura e confessado pelos símbolos de fé como verdadeiro Deus e verdadeiro homem (Jo 1.3; Jo 17.24; Gn 3.15; Mq 5.2).</li>
+                            <li>Religião sem Cristo é inútil e ele não precisa de acréscimos; desprezá-lo torna a vida cristã pesada, por isso devemos depender mais dele.</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=NLasQyfV4K8" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar" data-sem-player>
+                    <a class="video" href="https://www.youtube.com/watch?v=RZo0u4h_iqg" target="_blank" rel="noopener" aria-label="Abrir: O verdadeiro sentido de “não matarás”">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/RZo0u4h_iqg/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Mateus 5.21-26</strong><time>23/09/2020</time><span>Rev. Antônio Gonçalves</span></div>
+                        <h3>O verdadeiro sentido de “não matarás”</h3>
+                        <p>Continuando a série no Sermão do Monte, Jesus mostra que escribas e fariseus reduziam o sexto mandamento ao assassinato físico. Para Cristo, a lei é espiritual: ira, ódio, mágoa e insultos já quebram o “não matarás”. A única saída é o arrependimento e a reconciliação com Deus em Cristo.</p>
+                        <ul class="pontos">
+                            <li>Jesus não revoga a lei, mas corrige a interpretação superficial dos fariseus, que tratavam o mandamento como simples código penal (Mt 5.17-21; Êx 20.13; Gn 9.6).</li>
+                            <li>A lei é espiritual: quem se ira contra o irmão, o insulta ou o chama de tolo já está sujeito ao juízo (Mt 5.22; Rm 7.14).</li>
+                            <li>Quem guarda ódio não consegue adorar: é preciso primeiro reconciliar-se com o irmão, pois quem não ama o irmão não ama a Deus (Mt 5.23-24; 1Jo 4.20).</li>
+                            <li>Entre em acordo com o adversário enquanto está a caminho: só em Cristo, que morreu pelos pecadores, há paz com Deus antes do juízo (Mt 5.25-26; Mc 10.45; Hb 10.26-31).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=RZo0u4h_iqg" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
+        <section class="secao painel-aba" id="convidados" role="tabpanel" aria-labelledby="aba-convidados" hidden>
+            <div class="container">
+                <div class="serie"><span class="kicker" style="margin:0">Pastores convidados</span></div>
                 <div class="lista-sermoes">
                 <article class="cartao sermao revelar">
                     <a class="video" href="https://www.youtube.com/watch?v=I6wb3Ki-QrM" target="_blank" rel="noopener" aria-label="Assistir: A santidade na vida do cristão">
@@ -291,7 +549,7 @@
                         <div class="capa"><img src="https://i.ytimg.com/vi/7ZLwmKOqHM4/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
                     </a>
                     <div class="corpo">
-                        <div class="meta"><strong>Lucas 22.31-34</strong><time>29/07/2024</time><span>Rev. Luiz Augusto</span></div>
+                        <div class="meta"><strong>Lucas 22.31-34</strong><time>29/07/2024</time><span>Rev. José Jefferson</span></div>
                         <h3>Em meio às provas, Deus preserva a nossa fé</h3>
                         <p>Em Lucas 22.31-34, Jesus avisa Simão Pedro de que Satanás pediu para peneirá-lo como trigo, mas que Ele orou para que a sua fé não desfalecesse. O sermão destaca três características da fé: ela é provada, é intercedida e é revelada.</p>
                         <ul class="pontos">
@@ -303,17 +561,67 @@
                         <a class="link-seta" href="https://www.youtube.com/watch?v=7ZLwmKOqHM4" target="_blank" rel="noopener">Assistir no YouTube</a>
                     </div>
                 </article>
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=7_PrJ9WZn7o" target="_blank" rel="noopener" aria-label="Abrir: Os sofrimentos que Deus usa para pavimentar a história da Redenção!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/7_PrJ9WZn7o/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Rute 1.1-5</strong><time>17/07/2022</time><span>Rev. Ismael Isidoro</span></div>
+                        <h3>Os sofrimentos que Deus usa para pavimentar a história da Redenção!</h3>
+                        <p>Em Rute 1.1-5, uma família de Belém foge da fome para Moabe e ali perde o pai e os dois filhos. O pregador mostra que o livro de Rute ensina que Deus governa a história e usa até os sofrimentos para conduzir a história da Redenção até Cristo.</p>
+                        <ul class="pontos">
+                            <li>A fome: na “casa do pão” faltou pão, porque Deus disciplinava um povo desobediente e o chamava de volta para si (Rt 1.1; Jz 21.25; Lv 26.3-4).</li>
+                            <li>A fuga: Elimeleque, cujo nome significa “o Senhor é rei”, fugiu para Moabe, povo rejeitado por Deus, em vez de buscar o Senhor (Dt 23.3-4; Gn 3.9).</li>
+                            <li>A ruína da família: a morte de Elimeleque, o casamento dos filhos com moabitas e a morte deles deixaram Noemi desamparada e amarga (Rt 1.3-5; Rt 1.20).</li>
+                            <li>Deus cuida dos seus: Noemi volta ao saber que o Senhor deu pão ao povo, e Rute entra na genealogia de Davi e de Cristo (Rt 1.6; Mt 1.5).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=7_PrJ9WZn7o" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=oOnO97ucsEM" target="_blank" rel="noopener" aria-label="Abrir: Conselhos para uma Igreja acolhedora!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/oOnO97ucsEM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>3 João</strong><time>06/03/2022</time><span>Rev. Vailson</span></div>
+                        <h3>Conselhos para uma Igreja acolhedora!</h3>
+                        <p>No culto que encerrou o 43º aniversário da igreja, o pregador expõe a terceira carta de João, escrita a Gaio sobre o acolhimento de missionários. A partir dos exemplos de Gaio, Diótrefes e Demétrio, apresenta três conselhos para uma igreja que acolhe por causa do nome de Cristo.</p>
+                        <ul class="pontos">
+                            <li>Reconhecer o bom exemplo: Gaio andava na verdade e hospedava os irmãos, até estrangeiros, encaminhando-os de modo digno de Deus (3Jo 1-6).</li>
+                            <li>Sustentar os que saem por causa do nome é papel da igreja, não dos descrentes; assim nos tornamos cooperadores da verdade (3Jo 7-8).</li>
+                            <li>Reprovar o mau exemplo: Diótrefes queria a primazia, falava mal de João, recusava os irmãos e expulsava da igreja quem os recebia (3Jo 9-10).</li>
+                            <li>Reproduzir o bom exemplo: imitar o bem, como Demétrio, e acolher também quem chega à igreja, lembrando que Cristo nos acolheu (3Jo 11-12; Mt 25.40).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=oOnO97ucsEM" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
+                <article class="cartao sermao revelar">
+                    <a class="video" href="https://www.youtube.com/watch?v=2jSHs1Nf3Pk" target="_blank" rel="noopener" aria-label="Abrir: As condições para ser um discípulo de Cristo!">
+                        <div class="capa"><img src="https://i.ytimg.com/vi/2jSHs1Nf3Pk/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    </a>
+                    <div class="corpo">
+                        <div class="meta"><strong>Lucas 14.25-35</strong><time>06/03/2022</time><span>Rev. Vailson</span></div>
+                        <h3>As condições para ser um discípulo de Cristo!</h3>
+                        <p>Diante das grandes multidões que o seguiam, Jesus se volta e deixa claro que segui-lo tem condições, repetindo: “não pode ser meu discípulo”. Ser discípulo é aprender na prática a viver como o Mestre, pois o evangelho não é teórico: aquilo que se crê precisa ser vivido.</p>
+                        <ul class="pontos">
+                            <li>Amá-lo acima de todos: “aborrecer” pai, mãe, família e a própria vida é colocar Cristo à frente dos familiares, do lazer e de nós mesmos (Lc 14.26; Lc 6.40).</li>
+                            <li>Submeter-se ao sofrimento: tomar a cruz é aceitar provações e desprezo por causa de Cristo, ao contrário dos que pregam que crente não sofre (Lc 14.27; 2Tm 3.12).</li>
+                            <li>Calcular o preço e decidir: o construtor imprudente e o rei que vai à guerra ensinam a medir o custo de seguir Jesus e tomar uma decisão firme (Lc 14.28-32).</li>
+                            <li>Renunciar a tudo: quem não renuncia é como sal sem sabor, lançado fora; a vida de oração e de leitura bíblica mostra se de fato seguimos a Jesus (Lc 14.33-35).</li>
+                        </ul>
+                        <a class="link-seta" href="https://www.youtube.com/watch?v=2jSHs1Nf3Pk" target="_blank" rel="noopener">Assistir no YouTube</a>
+                    </div>
+                </article>
                 </div>
             </div>
         </section>
-
         <section class="secao" style="padding-top:0">
             <div class="container">
                 <div class="faixa-verde revelar">
                     <div>
                         <span class="kicker">YouTube</span>
                         <h2>Todas as pregações no canal</h2>
-                        <p>Séries em Atos, Oseias, Romanos, Rute e outras mensagens estão no canal da igreja.</p>
+                        <p>Cultos, reuniões de oração e a Escola Bíblica Dominical também estão no canal da igreja.</p>
                     </div>
                     <div class="acoes"><a class="botao-claro" href="https://www.youtube.com/@ipbvarzeaalegre/streams" target="_blank" rel="noopener">Abrir o canal</a></div>
                 </div>

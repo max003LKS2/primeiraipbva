@@ -400,3 +400,101 @@ a.video:hover .capa::after { transform: scale(1.1); }
     .ministerio { flex-direction: column; }
     .lista-horarios li { flex-direction: column; gap: .1rem; }
 }
+
+/* ---------- pregações: abas por série + grade estilo feed do YouTube ---------- */
+.abas {
+    display: flex; gap: .4rem; padding-top: 2rem; overflow-x: auto;
+    border-bottom: 1px solid var(--linha); scrollbar-width: none;
+}
+.aba {
+    flex: none; display: inline-flex; align-items: center; gap: .5rem;
+    padding: .8rem 1.2rem; border: 0; background: none; cursor: pointer;
+    font: 700 1rem var(--sans); color: var(--texto-suave);
+    border-bottom: 3px solid transparent; margin-bottom: -1px;
+}
+.aba:hover { color: var(--verde); }
+.aba[aria-selected="true"] { color: var(--verde); border-bottom-color: var(--terra); }
+.aba span { font-size: .78rem; color: var(--branco); background: var(--terra); border-radius: 99px; padding: 0 .5rem; }
+.aba:not([aria-selected="true"]) span { background: var(--linha); color: var(--texto-suave); }
+.aba:focus-visible { outline: 2px solid var(--verde); outline-offset: -2px; border-radius: 8px 8px 0 0; }
+.abas + .painel-aba, .painel-aba { padding-top: 2rem; }
+
+.painel-aba .lista-sermoes {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 2rem 1.4rem;
+}
+.painel-aba .sermao {
+    display: flex; flex-direction: column; background: none; border: 0; box-shadow: none; border-radius: 0; overflow: visible;
+}
+.painel-aba .sermao .video { border-radius: 12px; overflow: hidden; height: auto; }
+.painel-aba .sermao .video .capa { aspect-ratio: 16 / 9; min-height: 0; height: auto; }
+.painel-aba .sermao .video .capa img { transition: transform .3s ease; }
+.painel-aba .sermao .video:hover .capa img { transform: scale(1.04); }
+.painel-aba .sermao .corpo { padding: .8rem .1rem 0; display: flex; flex-direction: column; }
+.painel-aba .sermao h3 {
+    order: -1; font-family: var(--sans); font-size: 1.02rem; line-height: 1.35; color: var(--texto); margin: 0 0 .35rem;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.painel-aba .sermao .meta { font-size: .85rem; gap: .1rem .6rem; margin-bottom: .45rem; }
+.painel-aba .sermao .meta strong { font-size: .74rem; }
+.painel-aba .sermao .meta span { display: none; }
+.painel-aba .sermao .corpo > p {
+    font-size: .92rem; line-height: 1.5; margin: 0;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.painel-aba .sermao .pontos, .painel-aba .sermao .link-seta { display: none; }
+.painel-aba .serie { margin-bottom: 1.2rem; }
+.painel-aba .sermao h3 { cursor: pointer; }
+.painel-aba .sermao h3:hover { color: var(--verde); }
+.painel-aba .sermao .corpo:not(:has(> p)) .meta span { display: inline; }
+
+/* ---------- pasta da pregação (abre ao clicar no vídeo) ---------- */
+.pasta {
+    width: min(100% - 2rem, 720px); max-height: calc(100dvh - 2rem); padding: 0; border: 0;
+    border-radius: 18px; background: var(--branco); color: var(--texto); box-shadow: 0 30px 80px rgba(0, 0, 0, .35);
+    overflow: auto; overscroll-behavior: contain;
+}
+.pasta::backdrop { background: rgba(20, 42, 26, .72); backdrop-filter: blur(3px); }
+.pasta[open] { animation: pasta-abrir .25s ease; }
+@keyframes pasta-abrir { from { opacity: 0; transform: translateY(16px) scale(.98); } }
+.pasta-capa { aspect-ratio: 16 / 9; background: var(--verde-escuro); }
+.pasta-capa iframe { width: 100%; height: 100%; border: 0; display: block; }
+.pasta-sem-player { position: relative; display: block; height: 100%; color: var(--branco); text-decoration: none; }
+.pasta-sem-player img { width: 100%; height: 100%; object-fit: cover; display: block; filter: brightness(.55); }
+.pasta-sem-player span {
+    position: absolute; inset: 0; display: grid; place-items: center; padding-top: 5.5rem;
+    font-weight: 700; letter-spacing: .02em;
+}
+.pasta-sem-player span::before {
+    content: ''; position: absolute; top: 50%; left: 50%; width: 68px; height: 48px; transform: translate(-50%, -75%);
+    border-radius: 14px; background: #FF0000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='white'/%3E%3C/svg%3E") center / 28px no-repeat;
+}
+.pasta-sem-player:hover img { filter: brightness(.45); }
+.pasta-corpo { padding: 1.6rem 1.8rem 2rem; }
+.pasta-meta { display: flex; flex-wrap: wrap; gap: .3rem .9rem; font-size: .9rem; color: var(--texto-suave); margin-bottom: .7rem; }
+.pasta-meta strong { color: var(--terra-escura); letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; }
+.pasta h2 { font-size: clamp(1.3rem, 3vw, 1.7rem); margin-bottom: 1rem; }
+.pasta-texto p { color: var(--texto-suave); margin: 0; }
+.pasta-texto .pontos { margin: 1rem 0 0; padding-left: 1.2rem; color: var(--texto-suave); }
+.pasta-texto .pontos li { margin-bottom: .4rem; }
+.pasta-texto .pontos li::marker { color: var(--terra); }
+.pasta-vazio { font-style: italic; }
+.pasta-youtube { margin-top: 1.5rem; }
+.pasta-topo {
+    position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between;
+    padding: .45rem .5rem .45rem 1.2rem; background: var(--verde-escuro); color: var(--terra-clara);
+    font-weight: 700; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase;
+}
+.pasta-fechar {
+    width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer;
+    background: transparent; color: var(--branco); font-size: 1.7rem; line-height: 1;
+}
+.pasta-fechar:hover { background: rgba(255, 255, 255, .14); }
+body:has(.pasta[open]) { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .pasta[open] { animation: none; } }
+@media (max-width: 600px) {
+    .pasta-corpo { padding: 1.2rem 1.2rem 1.5rem; }
+}
+@media (max-width: 600px) {
+    .abas { gap: 0; }
+    .aba { padding: .8rem .75rem; font-size: .95rem; }
+}
