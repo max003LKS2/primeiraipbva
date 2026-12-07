@@ -3,227 +3,327 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Site oficial da Primeira Igreja Presbiteriana de Várzea Alegre - CE. Horários, história, ministérios, pregações e documentos oficiais.">
-    <title>Primeira Igreja Presbiteriana de Várzea Alegre</title>
+    <title>Igreja Presbiteriana de Várzea Alegre</title>
+    <meta name="description" content="Igreja Presbiteriana em Várzea Alegre - CE. Culto solene aos domingos às 18h, Escola Bíblica às 9h e reunião de oração às quartas às 19h.">
+    <meta name="theme-color" content="#2C5234">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Igreja Presbiteriana de Várzea Alegre">
+    <meta property="og:description" content="Igreja Presbiteriana em Várzea Alegre - CE. Culto solene aos domingos às 18h, Escola Bíblica às 9h e reunião de oração às quartas às 19h.">
+    <meta property="og:image" content="assets/img/compartilhar.png">
+    <link rel="icon" href="assets/img/icone.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/icone-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/img/icone-180.png">
     <link rel="stylesheet" href="style.css">
     <script src="main.js" defer></script>
 </head>
-<body data-page="home">
+<body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-
     <header class="site-header">
-        <div class="nav-wrap">
-            <div class="site-nav">
-                <a class="brand" href="index.html" aria-label="Ir para a página inicial">
-                    <span class="brand-mark">IPB</span>
-                    <span class="brand-text">
-                        <strong>Primeira Igreja Presbiteriana</strong>
-                        <span>Várzea Alegre - CE</span>
-                    </span>
+        <div class="faixa"></div>
+        <nav class="nav container" aria-label="Menu principal">
+            <a class="brand" href="index.html" aria-label="Igreja Presbiteriana de Várzea Alegre, página inicial">
+                <img src="assets/img/assinatura-horizontal-colorido.svg" alt="Igreja Presbiteriana de Várzea Alegre" width="160" height="58">
+            </a>
+            <button class="nav-toggle" type="button" data-nav-toggle aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+            <ul class="nav-menu" id="menu" data-nav-menu>
+                <li><a data-nav-link href="index.html">Início</a></li>
+                <li><a data-nav-link href="historia.html">História</a></li>
+                <li><a data-nav-link href="ministerios.html">Ministérios</a></li>
+                <li><a data-nav-link href="pregacoes.html">Pregações</a></li>
+                <li><a data-nav-link href="documentos.html">Documentos</a></li>
+                <li><a href="https://umpipbva.blogspot.com/" target="_blank" rel="noopener">Acervo</a></li>
+                <li><a data-nav-link class="nav-cta" href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+        <section class="banners" data-banners aria-roledescription="carrossel" aria-label="Destaques da igreja">
+            <div class="banners-trilho">
+            <article class="banner verde">
+                <div class="container banner-grade">
+                    <div>
+                        <span class="kicker">Toda quarta-feira</span>
+                        <h2>Reunião de oração</h2>
+                        <p>Estudo da Palavra e oração pela igreja, pela cidade e pelas famílias. Venha orar conosco.</p>
+                        <div class="filete"></div>
+                        <div class="acoes">
+                            <a class="botao-claro" href="contato.html">Como chegar</a>
+                            <a class="botao-contorno" href="#horarios">Ver horários</a>
+                        </div>
+                    </div>
+                    <div class="relogio" aria-hidden="true"><span class="dia">Quarta</span><span class="hora">19h</span><span class="periodo">estudo e oração</span></div>
+                </div>
+            </article>
+            <article class="banner noite">
+                <div class="container banner-grade">
+                    <div>
+                        <span class="kicker">Todos os domingos</span>
+                        <h2>Escola Bíblica Dominical</h2>
+                        <p>Classes para todas as idades, das crianças aos adultos, estudando as Escrituras juntos.</p>
+                        <div class="filete"></div>
+                        <div class="acoes">
+                            <a class="botao-claro" href="contato.html">Como chegar</a>
+                            <a class="botao-contorno" href="ministerios.html">Ministérios</a>
+                        </div>
+                    </div>
+                    <div class="relogio" aria-hidden="true"><span class="dia">Domingo</span><span class="hora">9h</span><span class="periodo">da manhã</span></div>
+                </div>
+            </article>
+            <article class="banner vermelho">
+                <div class="container banner-grade">
+                    <div>
+                        <span class="kicker">Todos os domingos</span>
+                        <h2>Culto solene</h2>
+                        <p>Adoração, louvor e pregação fiel da Palavra de Deus. Sua família é muito bem-vinda.</p>
+                        <div class="filete"></div>
+                        <div class="acoes">
+                            <a class="botao-claro" href="contato.html">Como chegar</a>
+                            <a class="botao-contorno" href="pregacoes.html">Ouvir pregações</a>
+                        </div>
+                    </div>
+                    <div class="relogio" aria-hidden="true"><span class="dia">Domingo</span><span class="hora">18h</span><span class="periodo">culto de adoração</span></div>
+                </div>
+            </article>
+            <article class="banner terra">
+                <div class="container banner-grade">
+                    <div>
+                        <span class="kicker">Instagram</span>
+                        <h2>Acompanhe a igreja no dia a dia</h2>
+                        <p>Avisos, programação da semana, fotos e versículos no perfil oficial da igreja.</p>
+                        <div class="filete"></div>
+                        <div class="acoes">
+                            <a class="botao-claro" href="https://www.instagram.com/ipbvarzeaalegre/" target="_blank" rel="noopener">Seguir @ipbvarzeaalegre</a>
+                        </div>
+                    </div>
+                    <div class="relogio" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3"/></svg><span class="arroba">@ipbvarzeaalegre</span></div>
+                </div>
+            </article>
+            <article class="banner noite youtube">
+                <div class="container banner-grade">
+                    <div>
+                        <span class="kicker">YouTube</span>
+                        <h2>Pregações e cultos em vídeo</h2>
+                        <p>Assista às mensagens expositivas e aos cultos transmitidos pelo canal da igreja.</p>
+                        <div class="filete"></div>
+                        <div class="acoes">
+                            <a class="botao-claro" href="https://www.youtube.com/@ipbvarzeaalegre" target="_blank" rel="noopener">Inscrever-se no canal</a>
+                            <a class="botao-contorno" href="pregacoes.html">Resumos das pregações</a>
+                        </div>
+                    </div>
+                    <div class="relogio" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg><span class="arroba">@ipbvarzeaalegre</span></div>
+                </div>
+            </article>
+            <article class="banner j316">
+                <div class="container banner-grade">
+                    <div>
+                        <span class="kicker">Juventude</span>
+                        <h2>Missão João 3:16</h2>
+                        <p>O grupo de jovens da igreja, focado em missão, evangelismo e comunhão. Siga no Instagram.</p>
+                        <div class="filete"></div>
+                        <div class="acoes">
+                            <a class="botao-claro" href="https://www.instagram.com/missaojoao3_16/" target="_blank" rel="noopener">Seguir @missaojoao3_16</a>
+                        </div>
+                    </div>
+                    <div class="relogio" aria-hidden="true"><span class="marca-j316"><span class="j">J</span><span class="ref">3:16</span></span></div>
+                </div>
+            </article>
+            </div>
+            <div class="banners-controles">
+                <button class="banners-seta" type="button" data-anterior aria-label="Banner anterior">&#8249;</button>
+                <div class="banners-pontos"></div>
+                <button class="banners-seta" type="button" data-proximo aria-label="Próximo banner">&#8250;</button>
+            </div>
+        </section>
+
+        <section class="secao" id="horarios">
+            <div class="container">
+                <div class="secao-topo">
+                    <div>
+                        <span class="kicker">Venha nos visitar</span>
+                        <h2>Horários de atividades</h2>
+                        <p>As reuniões da igreja ao longo da semana. Todos são bem-vindos.</p>
+                    </div>
+                    <a class="link-seta" href="https://maps.app.goo.gl/S7wHVMUfBPy" target="_blank" rel="noopener">Como chegar</a>
+                </div>
+                <div class="grade quatro">
+                <article class="cartao horario revelar">
+                    <span class="etiqueta">Quarta-feira</span>
+                    <div class="hora">19h</div>
+                    <p>Estudo bíblico e reunião de oração.</p>
+                </article>
+                <article class="cartao horario revelar">
+                    <span class="etiqueta">Quinta-feira</span>
+                    <div class="hora">18h30</div>
+                    <p>Projeto Sementes de Jesus: evangelização infantil e discipulado de adolescentes.</p>
+                </article>
+                <article class="cartao horario revelar">
+                    <span class="etiqueta">Domingo</span>
+                    <div class="hora">9h</div>
+                    <p>Escola Bíblica Dominical para todas as idades.</p>
+                </article>
+                <article class="cartao horario destaque revelar">
+                    <span class="etiqueta">Domingo</span>
+                    <div class="hora">18h</div>
+                    <p>Culto solene de adoração.</p>
+                </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao areia">
+            <div class="container">
+                <div class="secao-topo">
+                    <div>
+                        <span class="kicker">Palavra pregada</span>
+                        <h2>Últimas mensagens</h2>
+                        <p>Exposição bíblica na carta aos Hebreus. Na página de pregações há um resumo de cada mensagem.</p>
+                    </div>
+                    <a class="link-seta" href="pregacoes.html">Ver resumos</a>
+                </div>
+                <div class="grade quatro">
+                <a class="cartao video revelar" href="https://www.youtube.com/watch?v=uCh_YausZE0" target="_blank" rel="noopener">
+                    <div class="capa"><img src="https://i.ytimg.com/vi/uCh_YausZE0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="info">
+                        <span class="etiqueta">Hebreus 12.1-3</span>
+                        <h3>Corramos com perseverança a carreira</h3>
+                        <p>14/07/2025 · Rev. Antônio Gonçalves</p>
+                    </div>
                 </a>
+                <a class="cartao video revelar" href="https://www.youtube.com/watch?v=EXTM-s5cq44" target="_blank" rel="noopener">
+                    <div class="capa"><img src="https://i.ytimg.com/vi/EXTM-s5cq44/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="info">
+                        <span class="etiqueta">Hebreus 11.32-40</span>
+                        <h3>O duplo efeito da fé</h3>
+                        <p>07/07/2025 · Rev. Antônio Gonçalves</p>
+                    </div>
+                </a>
+                <a class="cartao video revelar" href="https://www.youtube.com/watch?v=Myz9nJaGnaI" target="_blank" rel="noopener">
+                    <div class="capa"><img src="https://i.ytimg.com/vi/Myz9nJaGnaI/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="info">
+                        <span class="etiqueta">Hebreus 11.30-32</span>
+                        <h3>Quais as características da fé verdadeira?</h3>
+                        <p>29/06/2025 · Rev. Antônio Gonçalves</p>
+                    </div>
+                </a>
+                <a class="cartao video revelar" href="https://www.youtube.com/watch?v=tdkaUlB6upA" target="_blank" rel="noopener">
+                    <div class="capa"><img src="https://i.ytimg.com/vi/tdkaUlB6upA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"></div>
+                    <div class="info">
+                        <span class="etiqueta">Hebreus 11.23-29</span>
+                        <h3>Moisés e a fé que vence o mundo</h3>
+                        <p>22/06/2025 · Rev. Antônio Gonçalves</p>
+                    </div>
+                </a>
+                </div>
+            </div>
+        </section>
 
-                <button class="nav-toggle" type="button" data-nav-toggle aria-label="Abrir menu" aria-expanded="false">
-                    <span></span>
-                </button>
+        <section class="secao">
+            <div class="container">
+                <blockquote class="citacao revelar">“Alegrei-me quando me disseram: Vamos à Casa do Senhor.”<cite>SALMO 122.1</cite></blockquote>
+            </div>
+        </section>
 
-                <ul class="nav-menu" data-nav-menu>
-                    <li><a data-nav-link href="index.html">Início</a></li>
-                    <li><a data-nav-link href="historia.html">História</a></li>
-                    <li><a data-nav-link href="ministerios.html">Ministérios</a></li>
-                    <li><a data-nav-link href="pregacoes.html">Pregações</a></li>
-                    <li><a data-nav-link href="documentos.html">Documentos</a></li>
-                    <li><a data-nav-link href="contato.html">Contato</a></li>
-                    <li><a data-nav-link href="https://umpipbva.blogspot.com/" target="_blank" rel="noreferrer">Acervo</a></li>
-                    <li><a data-nav-link href="redes.html" class="nav-cta">Redes Sociais</a></li>
+        <section class="secao areia">
+            <div class="container">
+                <div class="secao-topo">
+                    <div>
+                        <span class="kicker">Conheça</span>
+                        <h2>A vida da igreja</h2>
+                    </div>
+                </div>
+                <div class="grade quatro">
+                <a class="cartao revelar" href="historia.html">
+                    <h3>Nossa história</h3>
+                    <p>A igreja que nos abriga, sua caminhada em Várzea Alegre e a galeria da comunidade.</p>
+                    <span class="link-seta">Acessar</span>
+                </a>
+                <a class="cartao revelar" href="ministerios.html">
+                    <h3>Ministérios</h3>
+                    <p>SAF, UPH, Missão João 3:16 e Projeto Sementes de Jesus.</p>
+                    <span class="link-seta">Acessar</span>
+                </a>
+                <a class="cartao revelar" href="pregacoes.html">
+                    <h3>Pregações</h3>
+                    <p>Mensagens recentes com resumo, data e texto bíblico.</p>
+                    <span class="link-seta">Acessar</span>
+                </a>
+                <a class="cartao revelar" href="documentos.html">
+                    <h3>Documentos</h3>
+                    <p>Constituição, liturgia e Confissão de Fé de Westminster.</p>
+                    <span class="link-seta">Acessar</span>
+                </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" id="redes">
+            <div class="container">
+                <div class="secao-topo">
+                    <div>
+                        <span class="kicker">Conecte-se</span>
+                        <h2>Redes da igreja</h2>
+                    </div>
+                </div>
+                <div class="grade quatro">
+                <a class="cartao rede revelar" href="https://www.instagram.com/ipbvarzeaalegre/" target="_blank" rel="noopener"><span class="marca instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3"/></svg></span><div><h3>@ipbvarzeaalegre</h3><p>Instagram oficial da igreja</p></div></a>
+                <a class="cartao rede revelar" href="https://www.instagram.com/missaojoao3_16/" target="_blank" rel="noopener"><span class="marca" style="background:#233460"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3"/></svg></span><div><h3>@missaojoao3_16</h3><p>Instagram da Missão João 3:16</p></div></a>
+                <a class="cartao rede revelar" href="https://www.youtube.com/@ipbvarzeaalegre" target="_blank" rel="noopener"><span class="marca youtube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></span><div><h3>IPB Várzea Alegre</h3><p>Canal no YouTube</p></div></a>
+                <a class="cartao rede revelar" href="https://maps.app.goo.gl/S7wHVMUfBPy" target="_blank" rel="noopener"><span class="marca mapa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span><div><h3>Como chegar</h3><p>Abrir no Google Maps</p></div></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao" style="padding-top:0">
+            <div class="container">
+                <div class="faixa-verde revelar">
+                    <div>
+                        <span class="kicker">Rua Deputado Figueiredo Corrêa, 143</span>
+                        <h2>Esperamos você no domingo</h2>
+                        <p>Escola Bíblica às 9h e culto solene às 18h, no Centro de Várzea Alegre.</p>
+                    </div>
+                    <div class="acoes">
+                        <a class="botao-claro" href="https://maps.app.goo.gl/S7wHVMUfBPy" target="_blank" rel="noopener">Abrir no mapa</a>
+                        <a class="botao-contorno" href="contato.html">Contato</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-grade">
+            <div>
+                <img class="assinatura" src="assets/img/assinatura-horizontal-branco.svg" alt="Igreja Presbiteriana de Várzea Alegre" width="190" height="70">
+                <p>Rua Deputado Figueiredo Corrêa, 143 · Centro<br>Várzea Alegre - CE · 63540-000</p>
+                <p>Igreja federada à Igreja Presbiteriana do Brasil.</p>
+            </div>
+            <div>
+                <h3>Navegue</h3>
+                <ul>
+                    <li><a href="historia.html">Nossa história</a></li>
+                    <li><a href="ministerios.html">Ministérios</a></li>
+                    <li><a href="pregacoes.html">Pregações</a></li>
+                    <li><a href="documentos.html">Documentos</a></li>
+                    <li><a href="https://umpipbva.blogspot.com/" target="_blank" rel="noopener">Acervo</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Siga a igreja</h3>
+                <ul>
+                    <li><a href="https://www.instagram.com/ipbvarzeaalegre/" target="_blank" rel="noopener">Instagram · @ipbvarzeaalegre</a></li>
+                    <li><a href="https://www.instagram.com/missaojoao3_16/" target="_blank" rel="noopener">Instagram · @missaojoao3_16</a></li>
+                    <li><a href="https://www.youtube.com/@ipbvarzeaalegre" target="_blank" rel="noopener">YouTube · IPB Várzea Alegre</a></li>
+                    <li><a href="https://maps.app.goo.gl/S7wHVMUfBPy" target="_blank" rel="noopener">Como chegar</a></li>
                 </ul>
             </div>
         </div>
-
-        <div class="site-shell">
-            <section class="hero">
-                <div class="hero-grid">
-                    <div>
-                        <span class="eyebrow">Comunhão • Palavra • Serviço</span>
-                        <h1>Uma igreja organizada para servir a Cristo e abençoar Várzea Alegre.</h1>
-                        <p>
-                            Bem-vindo à Primeira Igreja Presbiteriana de Várzea Alegre. Aqui você encontra nossos cultos,
-                            história, ministérios, pregações e redes sociais organizados de forma clara e acessível.
-                        </p>
-
-                        <div class="hero-actions">
-                            <a class="button" href="historia.html">Conhecer a história</a>
-                            <a class="button-secondary" href="pregacoes.html">Ver pregações</a>
-                        </div>
-
-                        <div class="pill-row" aria-label="Resumo rápido">
-                            <span class="pill">Cultos aos domingos</span>
-                            <span class="pill">EBD às 9h</span>
-                            <span class="pill">Oração na quarta</span>
-                        </div>
-                    </div>
-
-                    <div class="hero-panel">
-                        <div class="mini-card">
-                            <strong>Horários principais</strong>
-                            <span>Quarta 19h, quinta 18h30, domingo 9h e 18h.</span>
-                        </div>
-                        <div class="mini-card">
-                            <strong>Conteúdo oficial</strong>
-                            <span>Documentos IPB, mensagens recentes e canais da igreja em um só lugar.</span>
-                        </div>
-                        <img src="https://scontent.fjdo10-1.fna.fbcdn.net/v/t39.30808-6/475127389_1055011190004708_3207207956818566137_n.jpg?stp=dst-jpg_s960x960_tt6&_nc_cat=111&ccb=1-7&_nc_sid=2a1932&_nc_ohc=T7FurT-BAg4Q7kNvwES90Pj&_nc_oc=Adpq1Vk1BlLyLQ1DpYzQ0J8q1gQT4dnOUuLpP6Kjss1gV3bCaU5CM8Lvi1HLWjOvTsE&_nc_zt=23&_nc_ht=scontent.fjdo10-1.fna&_nc_gid=QONlkBaSYNrGENIsfl1L2Q&_nc_ss=7b289&oh=00_Af5IC4dScVIvHFxvijk46qGqdCgvIu7etUTG2doDbBfsAQ&oe=6A016A8B" alt="Fachada da Primeira Igreja Presbiteriana de Várzea Alegre" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
-                    </div>
-                </div>
-            </section>
+        <div class="container rodape-base">
+            <span>&copy; <span data-year></span> IPB Várzea Alegre</span>
+            <span>Design by Clauber Souza</span>
         </div>
-    </header>
-
-    <main id="conteudo" class="content">
-        <div class="site-shell">
-            <section class="section">
-                <div class="section-inner">
-                    <div class="section-header">
-                        <div>
-                            <h2 class="section-title">Horários de atividades</h2>
-                            <p class="section-subtitle">As reuniões principais da igreja organizadas de forma rápida e clara.</p>
-                        </div>
-                    </div>
-
-                    <div class="grid two">
-                        <article class="card">
-                            <span class="tag">Quarta-feira</span>
-                            <h3 class="card-title">19h00</h3>
-                            <p>Estudo bíblico e reunião de oração.</p>
-                        </article>
-                        <article class="card">
-                            <span class="tag">Quinta-feira</span>
-                            <h3 class="card-title">18h30</h3>
-                            <p>Projeto Sementes de Jesus, com evangelização infantil e discipulado de adolescentes.</p>
-                        </article>
-                        <article class="card">
-                            <span class="tag">Domingo</span>
-                            <h3 class="card-title">09h00</h3>
-                            <p>Escola Bíblica Dominical.</p>
-                        </article>
-                        <article class="card">
-                            <span class="tag">Domingo</span>
-                            <h3 class="card-title">18h00</h3>
-                            <p>Culto solene de adoração.</p>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section">
-                <div class="section-inner">
-                    <div class="section-header">
-                        <div>
-                            <h2 class="section-title">Conheça o site</h2>
-                            <p class="section-subtitle">Navegue pelas diferentes áreas da vida e ministério da nossa comunidade.</p>
-                        </div>
-                    </div>
-
-                    <div class="grid three">
-                        <a class="link-card" href="historia.html">
-                            <strong>Nossa História</strong>
-                            <span>Espaço para o texto oficial e a foto da igreja.</span>
-                        </a>
-                        <a class="link-card" href="ministerios.html">
-                            <strong>Ministérios</strong>
-                            <span>SAF, UPH, Missão João 3:16 e Projeto Sementes de Jesus.</span>
-                        </a>
-                        <a class="link-card" href="pregacoes.html">
-                            <strong>Pregações</strong>
-                            <span>Canal do YouTube e mensagens recentes em destaque.</span>
-                        </a>
-                        <a class="link-card" href="documentos.html">
-                            <strong>Documentos IPB</strong>
-                            <span>Constituição, liturgia e Confissão de Fé.</span>
-                        </a>
-                        <a class="link-card" href="contato.html">
-                            <strong>Contato</strong>
-                            <span>Redes sociais, endereço e informações úteis.</span>
-                        </a>
-                        <a class="link-card" href="redes.html">
-                            <strong>Redes Sociais</strong>
-                            <span>Acesso direto aos botões oficiais da igreja.</span>
-                        </a>
-                        <a class="link-card" href="https://umpipbva.blogspot.com/" target="_blank" rel="noreferrer">
-                            <strong>Acervo</strong>
-                            <span>Blog com histórias, memórias e documentação da comunidade.</span>
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section">
-                <div class="section-inner">
-                    <div class="section-header">
-                        <div>
-                            <h2 class="section-title">Últimas mensagens</h2>
-                            <p class="section-subtitle">Seleção de pregações recentes publicadas no canal da igreja.</p>
-                        </div>
-                        <a class="compact-link" href="pregacoes.html">Abrir página de pregações</a>
-                    </div>
-
-                    <div class="grid two">
-                        <a class="link-card" href="https://youtu.be/Myz9nJaGnaI?si=4LlYOnW8Hf6ZezO2" target="_blank" rel="noreferrer">
-                            <strong>Quais as características da fé verdadeira? Hebreus 11.30-32</strong>
-                            <span>Rev. Antonio Gonçalves</span>
-                        </a>
-                        <a class="link-card" href="https://youtu.be/tdkaUlB6upA?si=7rd_m23ta8iVq-kx" target="_blank" rel="noreferrer">
-                            <strong>Hebreus 11.23-29, Moisés e a fé que vence o mundo</strong>
-                            <span>Rev. Antonio</span>
-                        </a>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section">
-                <div class="section-inner">
-                    <div class="section-header">
-                        <div>
-                            <h2 class="section-title">Documentos oficiais</h2>
-                            <p class="section-subtitle">Links úteis para conteúdo doutrinário e de organização da IPB.</p>
-                        </div>
-                        <a class="compact-link" href="documentos.html">Ver todos os documentos</a>
-                    </div>
-
-                    <div class="grid three">
-                        <a class="link-card" href="https://www.executivaipb.com.br/site/documentos/" target="_blank" rel="noreferrer">
-                            <strong>Constituição e Código de Disciplina</strong>
-                            <span>Documento institucional da IPB.</span>
-                        </a>
-                        <a class="link-card" href="https://www.executivaipb.com.br/arquivos/principios_liturgia.pdf" target="_blank" rel="noreferrer">
-                            <strong>Princípios de Liturgia</strong>
-                            <span>Material de referência para os cultos.</span>
-                        </a>
-                        <a class="link-card" href="https://monergismo.com/textos/catecismos/confissaodefe.htm" target="_blank" rel="noreferrer">
-                            <strong>Confissão de Fé de Westminster</strong>
-                            <span>Texto histórico de base reformada.</span>
-                        </a>
-                    </div>
-                </div>
-            </section>
-        </div>
-    </main>
-
-    <footer class="footer">
-        <div class="site-shell">
-            <div class="footer-card">
-                <div class="footer-grid">
-                    <div>
-                        <h2 class="section-title" style="color: inherit;">Primeira Igreja Presbiteriana de Várzea Alegre</h2>
-                        <p class="footer-note">Endereço: Rua Deputado Figueiredo Corrêa, 143 - Centro, Várzea Alegre - CE, 63540-000.</p>
-                    </div>
-                    <div class="footer-links">
-                        <a href="redes.html">Redes sociais</a>
-                        <a href="https://youtube.com/@ipbvarzeaalegre?si=4ZjE6SYk3M7LtfNg" target="_blank" rel="noreferrer">YouTube</a>
-                        <span class="footer-note">&copy; <span data-year></span> IPB Várzea Alegre | Design by Clauber Souza</span>
-                    </div>
-                </div>
-            </div>
-        </div>
+        <div class="faixa"></div>
     </footer>
 </body>
 </html>
