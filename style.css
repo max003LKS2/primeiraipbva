@@ -274,6 +274,15 @@ a.video:hover .capa::after { transform: scale(1.1); }
 .sermao .pontos li::marker { color: var(--terra); }
 .sermao .link-seta { display: inline-block; margin-top: 1.1rem; }
 .lista-sermoes { display: grid; gap: 1.6rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .6rem; padding-top: 2rem; }
+.chip {
+    display: inline-flex; align-items: center; gap: .5rem; padding: .5rem 1rem; border-radius: 99px;
+    background: var(--branco); border: 1px solid var(--linha); color: var(--verde); font-weight: 700; text-decoration: none;
+    transition: border-color .2s, background .2s;
+}
+.chip:hover { border-color: var(--terra); background: var(--areia); }
+.chip span { font-size: .8rem; color: var(--branco); background: var(--terra); border-radius: 99px; padding: 0 .5rem; }
+.chips + .secao { padding-top: 2rem; }
 .serie { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.6rem; }
 .serie::after { content: ''; flex: 1; height: 1px; background: var(--linha); }
 
