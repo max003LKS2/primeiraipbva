@@ -393,8 +393,26 @@ a.video:hover .capa::after { transform: scale(1.1); }
 @media (max-width: 600px) {
     .brand img { height: 46px; }
     .nav { min-height: 70px; }
-    .banner { padding: 2.5rem 0 5rem; }
-    .banner p { font-size: 1.08rem; }
+    /* banner mais baixo no celular: o horário vira um selo em linha e as bolinhas ficam na tela */
+    .banner { min-height: 0; padding: 2rem 0 4.2rem; align-items: flex-start; }
+    .banner h2 { font-size: 1.95rem; }
+    .banner p { font-size: 1.04rem; margin-top: .8rem; }
+    .banner .filete { margin-top: 1rem; }
+    .banner .acoes { margin-top: 1.4rem; }
+    .banner-grade { gap: 1.2rem; }
+    .relogio {
+        width: auto; aspect-ratio: auto; border-radius: 999px; border-width: 2px; box-shadow: none;
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: .15rem .6rem;
+        padding: .45rem 1rem; text-align: left;
+    }
+    .relogio::before { display: none; }
+    .relogio .dia { font-size: .72rem; letter-spacing: .2em; }
+    .relogio .hora { font-size: 1.6rem; margin: 0; }
+    .relogio .periodo { font-size: .9rem; }
+    .relogio svg { width: 24px; margin: 0; }
+    .relogio .arroba { font-size: .95rem; }
+    .marca-j316 .j { font-size: 2.2rem; line-height: 1; }
+    .marca-j316 .ref { font-size: .72rem; }
     .banners-seta { display: none; }
     .grade.quatro { grid-template-columns: 1fr; }
     .ministerio { flex-direction: column; }
@@ -494,7 +512,19 @@ body:has(.pasta[open]) { overflow: hidden; }
 @media (max-width: 600px) {
     .pasta-corpo { padding: 1.2rem 1.2rem 1.5rem; }
 }
-@media (max-width: 600px) {
-    .abas { gap: 0; }
-    .aba { padding: .8rem .75rem; font-size: .95rem; }
+/* no celular todas as abas aparecem: viram botões que quebram linha, sem nada escondido à direita */
+@media (max-width: 760px) {
+    .abas { flex-wrap: wrap; overflow: visible; gap: .5rem; border-bottom: 0; }
+    .aba {
+        padding: .5rem .9rem; font-size: .95rem; margin: 0;
+        border: 1px solid var(--linha); border-radius: 999px; background: var(--branco);
+    }
+    .aba[aria-selected="true"] { background: var(--verde); border-color: var(--verde); color: var(--branco); }
+    .aba[aria-selected="true"] span { background: var(--terra-clara); color: var(--verde-escuro); }
+    .aba:focus-visible { border-radius: 999px; outline-offset: 2px; }
+}
+
+/* no celular o conteúdo aparece direto, sem esperar a animação de rolagem */
+@media (max-width: 760px) {
+    .revelar { opacity: 1; transform: none; transition: none; }
 }
